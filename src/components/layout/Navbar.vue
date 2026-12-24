@@ -14,7 +14,7 @@ const isMenuOpen = ref(false);
     >
       <RouterLink to="/">
         <img
-          src="/Full_Logo_Sulthan_Feast.svg"
+          src="/Full_Logo_Sulthan_Feast.png"
           class="h-18"
           alt="Sulthan Feast Logo"
         />
