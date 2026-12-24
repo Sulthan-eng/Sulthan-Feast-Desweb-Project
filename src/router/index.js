@@ -37,6 +37,7 @@ const routes = [
     name: "Reservation",
     component: ReservationPage,
   },
+  { path: "/:pathMatch(.*)*", redirect: "/" },
 ];
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
