@@ -1,6 +1,38 @@
 # Sulthan Feast
 
-Sulthan Feast is my project in web design subject. This is only a frontend website, without backend.
+Website for Sulthan Feast, a Middle Eastern restaurant in Balikpapan, built as a Web Design course project. Frontend only, without a backend.
+
+> **Note:** The reservation form is a simulation. Submitted data is not sent or stored anywhere.
+
+## Features
+
+| Page | Route | Description |
+| --- | --- | --- |
+| Home | `/` | Hero, opening hours, and best sellers |
+| Menu | `/menu` | 5 category tabs and search by name across all categories |
+| Room | `/room` | VIP, VVIP, and meeting rooms |
+| Souvenirs & Gifts | `/souvenirs` | Snacks and crafts with prices |
+| About | `/about` | Restaurant story |
+| Reservation | `/reservation` | Reservation form (simulation) |
+
+## Tech Stack
+
+Vue 3, Vue Router, Vite, Tailwind CSS 4, Font Awesome
+
+## Requirements
+
+Node.js `^20.19.0 || >=22.12.0`
+
+## Project Structure
+
+```
+src/
+├── assets/      # images and global styles
+├── components/  # UI components, grouped by page
+├── data/        # menu, room, and souvenir data
+├── pages/       # one file per route
+└── router/      # route definitions
+```
 
 ## Recommended IDE Setup
 
@@ -36,3 +68,5 @@ npm run dev
 ```sh
 npm run build
 ```
+
+To change menu items, rooms, or souvenirs, edit the files in `src/data/`.
