@@ -2,16 +2,12 @@
 
 <template>
   <div class="bg-zinc-900 pt-15 pb-20 text-white">
-    <h1
-      class="text-center"
-    >
-      Our Story
-    </h1>
+    <h1 v-fade-in class="text-center">Our Story</h1>
 
     <div
       class="mx-auto flex max-w-6xl flex-col items-center gap-10 p-6 md:flex-row md:gap-20 md:p-8"
     >
-      <div class="flex w-full justify-center md:w-1/2 md:justify-end">
+      <div v-fade-in class="flex w-full justify-center md:w-1/2 md:justify-end">
         <img
           src="@/assets/images/menu/maincourse-sidedish/kebuli_sapi.png"
           alt="Sulthan Feast Story"
@@ -19,7 +15,7 @@
         />
       </div>
 
-      <div class="w-full text-center md:w-1/2 md:text-left">
+      <div v-fade-in class="w-full text-center md:w-1/2 md:text-left">
         <p
           class="text-justify text-base leading-relaxed text-gray-200 md:text-lg"
         >

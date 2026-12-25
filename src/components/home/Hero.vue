@@ -10,7 +10,7 @@ import heroImg from "@/assets/images/heroSection/hero_foto.jpg";
     <div class="absolute inset-0 bg-[rgba(0,0,0,0.5)]"></div>
     <div class="relative isolate px-6 pt-14 lg:px-8">
       <div class="mx-auto max-w-2xl py-24 sm:py-32 lg:py-48">
-        <div class="text-center">
+        <div class="motion-safe:animate-fade-in text-center">
           <h1
             class="text-4xl font-semibold tracking-wide text-balance text-white sm:text-5xl lg:text-7xl"
           >

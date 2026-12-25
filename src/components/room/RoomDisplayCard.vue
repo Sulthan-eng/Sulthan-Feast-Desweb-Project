@@ -1,8 +1,13 @@
 <script setup>
-defineProps({
+const props = defineProps({
   room: Object,
   index: Number,
 });
+
+// Kartu ganjil dibalik (flex-row-reverse), jadi gambarnya ada di kanan
+const isReversed = props.index % 2 === 1;
+const imageSide = isReversed ? "right" : "left";
+const textSide = isReversed ? "left" : "right";
 </script>
 
 <template>
@@ -11,12 +16,14 @@ defineProps({
     :class="index % 2 === 1 ? 'flex-row-reverse' : ''"
   >
     <img
+      v-fade-in:[imageSide]
       :src="room.image"
       :alt="room.name"
       class="w-1/2 rounded-md object-cover"
     />
 
     <div
+      v-fade-in:[textSide]
       class="w-1/2"
       :class="index % 2 === 1 ? 'pr-4 text-left md:pr-10' : 'pl-4 md:pl-10'"
     >

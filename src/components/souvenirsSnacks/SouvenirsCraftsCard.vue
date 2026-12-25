@@ -6,6 +6,7 @@ defineProps({
 
 <template>
   <div
+    v-fade-in
     class="flex h-auto w-80 flex-col items-center overflow-hidden rounded-lg bg-white shadow-md transition-shadow duration-300 hover:shadow-xl"
   >
     <img
