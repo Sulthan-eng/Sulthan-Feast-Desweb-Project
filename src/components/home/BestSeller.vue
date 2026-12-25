@@ -3,9 +3,9 @@ import { RouterLink } from "vue-router";
 </script>
 
 <template>
-  <section class="py-16 text-white sm:py-24">
+  <section class="overflow-x-clip py-16 text-white sm:py-24">
     <div class="container mx-auto px-4">
-      <div class="text-center">
+      <div v-fade-in class="text-center">
         <h1 class="md:text-4xl">BEST SELLER</h1>
         <p class="mt-5 mb-12 text-lg text-gray-200 md:mb-16">
           Menu yang paling banyak disukai
@@ -13,7 +13,7 @@ import { RouterLink } from "vue-router";
       </div>
 
       <div class="grid grid-cols-1 gap-12 md:grid-cols-2 lg:gap-48">
-        <div class="flex flex-col items-center text-center">
+        <div v-fade-in:left.md class="flex flex-col items-center text-center">
           <img
             src="@/assets/images/menu/maincourse-sidedish/briyani_domba.png"
             alt="Nasi Briyani Domba"
@@ -22,7 +22,7 @@ import { RouterLink } from "vue-router";
           <h3 class="mt-5 text-xl">Nasi Briyani Domba</h3>
         </div>
 
-        <div class="flex flex-col items-center text-center">
+        <div v-fade-in:right.md class="flex flex-col items-center text-center">
           <img
             src="@/assets/images/menu/maincourse-sidedish/kebuli_ayam.jpg"
             alt="Nasi Kebuli Ayam"
@@ -31,7 +31,7 @@ import { RouterLink } from "vue-router";
           <h3 class="mt-5 text-xl">Nasi Kebuli Ayam</h3>
         </div>
 
-        <div class="flex flex-col items-center text-center">
+        <div v-fade-in:left.md class="flex flex-col items-center text-center">
           <img
             src="@/assets/images/menu/appertizer-dessert/kebab.jpg"
             alt="Kebab"
@@ -40,7 +40,7 @@ import { RouterLink } from "vue-router";
           <h3 class="mt-5 text-xl">Kebab</h3>
         </div>
 
-        <div class="flex flex-col items-center text-center">
+        <div v-fade-in:right.md class="flex flex-col items-center text-center">
           <img
             src="@/assets/images/menu/beverage/karak_tea.jpeg"
             alt="Karak Tea"
