@@ -69,8 +69,9 @@ const minDate = computed(() => getTodayDate());
 
 <template>
   <div class="p-4 pt-15 pb-100 text-white">
-    <h1 class="space-y-4 text-center">Reservations</h1>
+    <h1 v-fade-in class="space-y-4 text-center">Reservations</h1>
     <p
+      v-fade-in
       class="mx-auto mt-8 max-w-3xl px-6 text-center leading-relaxed font-medium text-gray-300"
     >
       Rayakan hari spesial anda di Sulthan Fest dengan masakan, interior, serta
@@ -80,6 +81,7 @@ const minDate = computed(() => getTodayDate());
 
     <div
       v-if="isSubmitted"
+      v-fade-in
       class="mx-auto mt-12 max-w-2xl rounded-md border border-green-600 bg-green-800/50 p-5 text-center text-green-100"
     >
       <p class="text-center text-lg font-bold">
@@ -93,6 +95,7 @@ const minDate = computed(() => getTodayDate());
 
     <form
       v-else
+      v-fade-in
       @submit.prevent="handleSubmit"
       class="mx-auto mt-12 max-w-4xl rounded-2xl border border-white/5 bg-zinc-800/80 p-6 shadow-2xl md:p-10"
     >
