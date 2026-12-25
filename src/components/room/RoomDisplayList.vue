@@ -4,10 +4,11 @@ import RoomDisplayCard from "@/components/room/RoomDisplayCard.vue";
 </script>
 
 <template>
-  <section class="pt-15 pb-20 text-white">
-    <h1 class="text-center">OUR ROOM</h1>
+  <section class="overflow-x-clip pt-15 pb-20 text-white">
+    <h1 v-fade-in class="text-center">OUR ROOM</h1>
 
     <p
+      v-fade-in
       class="mx-auto mt-5 max-w-4xl px-6 text-center leading-relaxed font-medium text-gray-300"
     >
       Selain tempat duduk reguler, Sulthan Feast juga memiliki ruangan bernuansa
