@@ -16,7 +16,7 @@
 
       <div class="flex flex-col items-start space-y-2 md:items-center">
         <h3 class="mb-2 text-xl font-semibold uppercase">Kontak</h3>
-        <p class="text-base">Whatsapp : 0853-9141-9495</p>
+        <p class="text-base">Whatsapp : 0850-9242-9595</p>
         <p class="text-base">Telepon : 0542-7341-0908</p>
       </div>
 
